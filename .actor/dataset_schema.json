@@ -23,6 +23,7 @@
   "views": {
     "overview": {
       "title": "Domains Overview",
+      "description": "One row per enriched domain: reachability, page title, detected tech stack, public emails and final URL. Open the full item for DNS, social links and key pages.",
       "transformation": {
         "fields": ["domain", "reachable", "title", "techStack", "emails", "finalUrl"]
       },

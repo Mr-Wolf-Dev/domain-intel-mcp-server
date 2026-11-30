@@ -1,6 +1,6 @@
 {
   "actorOutputSchemaVersion": 1,
-  "title": "B2B Domain Intelligence & Email Verifier Output",
+  "title": "Email Provider Detector (Google Workspace vs Microsoft 365) Output",
   "description": "Enriched B2B domain intelligence records with tech stack, emails, social links, and DNS/MX deliverability checks.",
   "type": "object",
   "properties": {

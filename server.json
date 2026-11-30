@@ -1,17 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Mr-Wolf-Dev/domain-intel-mcp-server",
-  "title": "B2B Domain Intelligence & Email Verifier + MCP",
+  "title": "Email Provider Detector (Google Workspace vs Microsoft 365) + MCP",
   "description": "B2B domain enrichment: tech stack, DNS, MX/SPF/DMARC, email deliverability and public contacts.",
   "repository": {
     "url": "https://github.com/Mr-Wolf-Dev/domain-intel-mcp-server",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mr-wolf-1--domain-intel-mcp-server.apify.actor/mcp"
+      "url": "https://mr-wolf-1--domain-intel-mcp-server.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Required: 'Bearer <your Apify API token>' (Apify Standby rejects requests without it). Create one at https://console.apify.com/settings/integrations. Runs and Pay-Per-Event charges use your Apify account.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }

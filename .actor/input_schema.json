@@ -1,5 +1,6 @@
 {
-  "title": "B2B Domain Intelligence & Email Verifier Input",
+  "title": "Email Provider Detector (Google Workspace vs Microsoft 365) Input",
+  "description": "Paste company domains, website URLs or email addresses. Each one is normalized to its bare domain, deduplicated and enriched with DNS email readiness and/or homepage tech stack and contacts.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -8,14 +9,21 @@
       "type": "array",
       "description": "List of domains (e.g. stripe.com), website URLs, or email addresses to enrich.",
       "editor": "stringList",
-      "prefill": ["stripe.com", "openai.com"],
-      "default": []
+      "prefill": [
+        "stripe.com",
+        "openai.com"
+      ],
+      "default": [
+        "stripe.com"
+      ],
+      "sectionCaption": "Domains"
     },
     "includeDns": {
       "title": "Include DNS / Email Readiness Check",
       "type": "boolean",
       "description": "Resolve MX, SPF, and DMARC records to detect email provider (Google Workspace, Microsoft 365) and deliverability score.",
-      "default": true
+      "default": true,
+      "sectionCaption": "Checks"
     },
     "includeHtmlAnalysis": {
       "title": "Include Tech Stack & Contact Extraction",
@@ -30,7 +38,8 @@
       "minimum": 1,
       "maximum": 1000,
       "prefill": 25,
-      "default": 100
+      "default": 100,
+      "sectionCaption": "Limits"
     }
   }
 }

@@ -8,7 +8,7 @@ Guida rapida per configurare **Publication**, **Icona**, **256 MB RAM** e **Pay-
 
 - **Title (SEO):**
   ```text
-  B2B Domain Intelligence & Email Verifier (Tech Stack, DNS/MX + MCP)
+  Email Provider Detector (Google Workspace vs Microsoft 365) (Tech Stack, DNS/MX + MCP)
   ```
 - **Short description:**
   ```text

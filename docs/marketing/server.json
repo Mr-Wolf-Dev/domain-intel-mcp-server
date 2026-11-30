@@ -1,6 +1,6 @@
 {
   "name": "domain-intel-mcp-server",
-  "displayName": "B2B Domain Intelligence & Email Verifier (Tech Stack, DNS/MX, Contacts)",
+  "displayName": "Email Provider Detector (Google Workspace vs Microsoft 365) (Tech Stack, DNS/MX, Contacts)",
   "version": "0.1.0",
   "vendor": "mrWolf",
   "description": "Streamable HTTP MCP server & Apify Actor for B2B lead enrichment: tech stack detection, DNS/MX/SPF/DMARC email readiness, social links, emails, and key company pages.",
